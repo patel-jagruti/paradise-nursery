@@ -1,0 +1,149 @@
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Landing Page with Botanical Background Image */
+.landing-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.background-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('./assets/nursery-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(0.82);
+  z-index: 0;
+}
+
+.landing-overlay {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    rgba(6, 44, 24, 0.78) 0%,
+    rgba(10, 35, 22, 0.68) 50%,
+    rgba(15, 23, 42, 0.75) 100%
+  );
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+}
+
+.landing-content {
+  max-width: 1180px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(320px, 1.3fr);
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background-color: rgba(163, 230, 53, 0.18);
+  border: 1px solid rgba(190, 242, 100, 0.45);
+  color: #d9f99d;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 4.5vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0 0 0.75rem;
+  color: #ffffff;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.hero-divider {
+  width: 72px;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #84cc16, #22c55e);
+  margin: 0.5rem 0 1.25rem;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #e2f5ea;
+  margin: 0 0 2rem;
+}
+
+.get-started-button {
+  padding: 0.95rem 2.25rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(21, 128, 61, 0.45);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.get-started-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(34, 197, 94, 0.5);
+  background: linear-gradient(135deg, #16a34a 0%, #166534 100%);
+}
+
+.get-started-button:active {
+  transform: translateY(0);
+}
+
+.hero-about-card {
+  background: rgba(15, 38, 26, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 18px;
+  padding: 2rem 2.25rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+.product-list-container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f4f7f4;
+}
+
+@media (max-width: 900px) {
+  .landing-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .hero-about-card {
+    padding: 1.5rem;
+  }
+}

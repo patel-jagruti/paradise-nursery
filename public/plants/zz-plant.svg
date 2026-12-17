@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#3f3f46"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="16" fill="url(#bg)"/>
+  <ellipse cx="160" cy="214" rx="58" ry="8" fill="#000000" opacity="0.1"/>
+  
+    <path d="M148 150 Q135 90 124 44" stroke="#15803d" stroke-width="4" fill="none"/>
+    <path d="M160 150 Q162 85 164 30" stroke="#166534" stroke-width="4" fill="none"/>
+    <path d="M172 150 Q186 95 198 48" stroke="#15803d" stroke-width="4" fill="none"/>
+    <g fill="#22c55e">
+      <ellipse cx="116" cy="112" rx="12" ry="7" transform="rotate(-30 116 112)"/>
+      <ellipse cx="144" cy="108" rx="12" ry="7" transform="rotate(30 144 108)"/>
+      <ellipse cx="112" cy="82" rx="11" ry="6.5" transform="rotate(-30 112 82)"/>
+      <ellipse cx="140" cy="78" rx="11" ry="6.5" transform="rotate(30 140 78)"/>
+      <ellipse cx="148" cy="96" rx="12" ry="7" transform="rotate(-25 148 96)"/>
+      <ellipse cx="176" cy="94" rx="12" ry="7" transform="rotate(25 176 94)"/>
+      <ellipse cx="150" cy="64" rx="11" ry="6.5" transform="rotate(-25 150 64)"/>
+      <ellipse cx="176" cy="62" rx="11" ry="6.5" transform="rotate(25 176 62)"/>
+      <ellipse cx="182" cy="112" rx="12" ry="7" transform="rotate(-25 182 112)"/>
+      <ellipse cx="206" cy="108" rx="12" ry="7" transform="rotate(25 206 108)"/>
+      <ellipse cx="186" cy="80" rx="11" ry="6.5" transform="rotate(-25 186 80)"/>
+      <ellipse cx="208" cy="78" rx="11" ry="6.5" transform="rotate(25 208 78)"/>
+    </g>
+  
+  <path d="M122 158 L198 158 L188 210 Q160 216 132 210 Z" fill="url(#pot)"/>
+  <rect x="115" y="148" width="90" height="14" rx="6" fill="#3f3f46"/>
+</svg>
